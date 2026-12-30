@@ -1,0 +1,2 @@
+# Let two equal enchants go past the normal max (Sharpness V + V = VI)
+allow-over-max-level: false

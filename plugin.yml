@@ -1,0 +1,12 @@
+name: SuperAnvil
+version: '1.2.0'
+main: me.superanvil.SuperAnvil
+api-version: '1.21'
+description: An uncraftable anvil item that fuses enchantments and abilities.
+commands:
+  superanvil:
+    description: Get the Super Anvil (creative only)
+    permission: superanvil.give
+permissions:
+  superanvil.give:
+    default: op
